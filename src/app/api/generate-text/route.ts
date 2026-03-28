@@ -43,6 +43,8 @@ export async function POST(req: NextRequest) {
       },
     });
 
+//42056
+
     const layoutInstruction =
       LAYOUT_PROMPTS[layout] || LAYOUT_PROMPTS["content"];
 
